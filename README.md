@@ -240,8 +240,8 @@ Flask emits → hospital: ambulance_vitals_update  (vitals + ETA)
 
 ## 👨‍💻 Developer
 
-**Amrutansh Panigrahi**
-- GitHub → [amrutanshpanigrahi](https://github.com/amrutanshpanigrahi)
+**Ayush Mohapatra**
+- GitHub → [Ayush Mohapatra](https://github.com/AyushMohapatra7781)
 
 ---
 
